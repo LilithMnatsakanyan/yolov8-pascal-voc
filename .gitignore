@@ -1,0 +1,21 @@
+# Datasets and generated YOLO data
+data/
+VOC_YOLO/
+VOCtrainval_*/
+*.tar
+
+# Ultralytics training runs and weights
+runs/
+*.pt
+*.avi
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
