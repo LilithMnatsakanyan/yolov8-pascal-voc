@@ -50,5 +50,7 @@ jupyter notebook yolo_voc.ipynb
 3. Run the training cells (`train1`, then optionally the YOLOv8l run), then the validation cells.
 4. The last cell opens the webcam; press `Esc` to stop. It needs trained weights at `runs/detect/train10/weights/best.pt`. Weights are not included in this repo.
 
-## What I'd do differently
-I would evaluate on the VOC2007 test set so the numbers are comparable with published results, and let the YOLOv8l run finish instead of stopping at 21 of 60 epochs. I would also move the pipeline from one notebook into scripts with a config file per run, so that every result can be traced to its exact settings.
+## Next steps
+- Evaluate on the VOC2007 test set, the standard benchmark, to compare directly with published YOLO results.
+- Train YOLOv8l for the full 60 epochs: its mAP@0.5:0.95 was still rising when the run stopped at epoch 21.
+- Move the pipeline from the notebook into training scripts with one config file per run.
