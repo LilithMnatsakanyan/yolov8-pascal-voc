@@ -1,0 +1,9 @@
+# Developed with Python 3.11, Ultralytics 8.3.141 and a CUDA build of PyTorch 2.7.
+# Install PyTorch for your CUDA version first: https://pytorch.org/get-started/locally/
+ultralytics==8.3.141
+opencv-python
+pandas
+matplotlib
+seaborn
+tqdm
+notebook
